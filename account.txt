@@ -1,4 +1,4 @@
 initial amount: balance
 closure amount
 feature account branch
-feature transaction
+feature transaction -1 
